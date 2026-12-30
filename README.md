@@ -1,28 +1,34 @@
-# Curso SQL - Dev Aprender
+# Curso SQL — Dev Aprender
 
-Repositório dedicado aos meus estudos e resolução de desafios do [Curso SQL Completo para Iniciantes](https://www.youtube.com/watch?v=G7bMwefn8RQ) ministrado pelo canal **Dev Aprender** (Jhonatan de Souza).
+Repositório dos meus estudos de SQL no Curso SQL Completo para Iniciantes do canal **Dev Aprender** (Jhonatan de Souza), com scripts das aulas e desafios resolvidos sobre a base de exemplo **AdventureWorks2017** (SQL Server).
 
-## Sobre o Projeto
-Este projeto funciona como um portfólio do meu aprendizado prático em Banco de Dados. Aqui estão documentados os scripts SQL contendo os comandos que estudei, consultas complexas e a resolução de problemas de negócios fictícios propostos durante as aulas.
+Este repositório documenta minha prática de consultas SQL aplicadas a problemas de negócio fictícios.
 
-## Base de Dados
-Os scripts deste repositório foram desenvolvidos utilizando o banco de dados de exemplo **AdventureWorks2017**.
-O mesmo pode ser baixado neste [link](https://drive.google.com/file/d/1LCofjYj-pV1asBLrxtgPDsbqMFRefHW5/view)
+## Estrutura
 
-## Tópicos Abordados
-Durante o curso, pratiquei e apliquei os seguintes conceitos de SQL Server:
+- `Aulas/` — scripts produzidos ao longo das aulas
+- `Desafios/` — desafios propostos no curso, resolvidos por mim
 
-*   **Consultas Básicas:** `SELECT`, `DISTINCT`, `TOP`
-*   **Filtros e Operadores:** `WHERE`, `AND/OR`, `BETWEEN`, `IN`, `LIKE`
-*   **Ordenação e Agrupamento:** `ORDER BY`, `GROUP BY`, `HAVING`
-*   **Funções de Agregação:** `COUNT`, `SUM`, `MIN`, `MAX`, `AVG`
-*   **Relacionamentos (Joins):** `INNER JOIN`, `LEFT/RIGHT/FULL OUTER JOIN`, `SELF JOIN`, `UNION`
-*   **Consultas Avançadas:** Subqueries (Subselects)
-*   **Manipulação de Dados:** Funções de Data (`DATEPART`), String e Funções Matemáticas
-*   **Estrutura e CRUD:** `CREATE TABLE`, `INSERT`, `UPDATE`, `DELETE`, `ALTER TABLE`, `DROP TABLE`
-*   **Outros:** Chaves Primárias (PK), Chaves Estrangeiras (FK), Restrições (`NOT NULL`, `UNIQUE`, `CHECK`) e Views.
+## Tópicos já praticados
 
-## Ferramentas Utilizadas
-*   **SGBD:** Microsoft SQL Server
-*   **IDE:** SQL Server Management Studio 22(SSMS)
-*   **Versionamento:** Git e GitHub Desktop  
+- Consultas: `SELECT`, `DISTINCT`, `TOP`
+- Filtros: `WHERE`, `AND`/`OR`, `BETWEEN`, `IN`, `LIKE`
+- Ordenação e agrupamento: `ORDER BY`, `GROUP BY`, `HAVING`
+- Agregações: `COUNT`, `SUM`, `MIN`, `MAX`, `AVG`
+
+## Em andamento / próximos passos
+
+- Relacionamentos: `JOIN`s e `UNION`
+- Subqueries
+- Funções de data, string e matemáticas
+- CRUD e estrutura: `CREATE TABLE`, `INSERT`, `UPDATE`, `DELETE`, chaves e restrições
+
+## Ferramentas
+
+- Microsoft SQL Server + SQL Server Management Studio (SSMS)
+- Git e GitHub
+
+## Como rodar
+
+1. Restaure a base AdventureWorks2017 no seu SQL Server.
+2. Abra qualquer script de `Aulas/` ou `Desafios/` no SSMS e execute sobre essa base.
